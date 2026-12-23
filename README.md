@@ -1,0 +1,2 @@
+# Probabilidad_condicional_independencia
+Probabilidad condicional para metalurgistas
